@@ -12,6 +12,11 @@ You can also create an Environment object directly if you have the FQDN for the 
 var environment = new Environment(YourEnvironmentFqdn, YourAccessToken);
 ```
 
+An Environment object can then be used to get the availability of data:
+
+```cs
+var availability =  await environment.GetAvailabilityAsync();
+```
 
 This is using the [Get Environment Availability API](https://docs.microsoft.com/en-us/rest/api/time-series-insights/time-series-insights-reference-queryapi#get-environment-availability-api)
 
