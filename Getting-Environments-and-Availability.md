@@ -13,4 +13,6 @@ var environment = new Environment(YourEnvironmentFqdn, YourAccessToken);
 ```
 
 
+This is using the [Get Environment Availability API](https://docs.microsoft.com/en-us/rest/api/time-series-insights/time-series-insights-reference-queryapi#get-environment-availability-api)
+
 
