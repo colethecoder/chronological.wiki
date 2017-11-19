@@ -6,6 +6,6 @@ Getting Started
 * [Getting Environments and Availability](Getting-Environments-and-Availability)
 
 Queries
-* Events
+* [Events](Event-Queries)
 * Aggregates
 
