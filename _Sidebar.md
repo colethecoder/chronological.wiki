@@ -2,8 +2,8 @@
 
 Getting Started
 * [Environment Config](Environment-Config)
-* Creating a Connection
-* Getting Environments and Availability
+* [Creating a Connection](Creating-a-connection)
+* [Getting Environments and Availability](Getting-Environments-and-Availability)
 
 Queries
 * Events
