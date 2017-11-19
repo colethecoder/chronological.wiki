@@ -1,7 +1,7 @@
 Home
 
 Getting Started
-* [Environment Config](EnvironmentConfig)
+* [Environment Config](Environment-Config)
 * Creating a Connection
 * Getting Environments and Availability
 
