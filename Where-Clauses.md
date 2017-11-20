@@ -1,6 +1,8 @@
-There are two approaches you can use to Where clauses in Chronological.
+There are two approaches you can use to Where clauses in Chronological. Filter objects or predicate strings
 
-The first is using Filter objects. The simplest is Equal for example
+# Filter Objects
+
+The simplest is Equal:
 
 ```cs
 .Where(Filter.Equal(Property.Custom("data.type", DataType.String), "State")))
@@ -16,7 +18,9 @@ Multiple Filter objects can be applied using an And i.e.
             ))
 ```
 
-The second is using predicate strings, these are strings that match the input you might use on the Time Series Insights web UI.
+# Predicate Strings
+
+Tthese are strings that match the input you might use on the Time Series Insights web UI.
 
 ```cs
 .Where("[data.type] = 'Low Level Alert State'")
