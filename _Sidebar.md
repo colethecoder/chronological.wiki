@@ -8,4 +8,5 @@ Getting Started
 Queries
 * [Events](Event-Queries)
 * Aggregates
+* [Where Clauses](Where-Clauses)
 
