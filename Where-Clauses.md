@@ -1,6 +1,6 @@
 There are two approaches you can use to Where clauses in Chronological. Filter objects or predicate strings
 
-# Filter Objects
+## Filter Objects
 
 The simplest is Equal:
 
@@ -18,7 +18,7 @@ Multiple Filter objects can be applied using an And i.e.
             ))
 ```
 
-# Predicate Strings
+## Predicate Strings
 
 Tthese are strings that match the input you might use on the Time Series Insights web UI.
 
