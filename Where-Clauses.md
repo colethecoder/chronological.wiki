@@ -1,4 +1,4 @@
-There are two approaches you can use to Where clauses in Chronological. Filter objects or predicate strings
+There are two approaches you can use to build Where clauses in Chronological. Filter objects or predicate strings
 
 ## Filter Objects
 
