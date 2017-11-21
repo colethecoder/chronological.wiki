@@ -1,3 +1,4 @@
+```cs
 var aggregates = await environment.AggregateQuery("test")
     .WithSearch(Search.Span(fromDate, toDate))
     .WithAggregate(Aggregate.UniqueValues(Property.Custom("data.type", DataType.String), Limit.Take(10))
@@ -5,3 +6,4 @@ var aggregates = await environment.AggregateQuery("test")
             .WithMeasure(Measure.Maximum(Property.Custom("data.value", DataType.Double)))))
     .Where(Filter.Equal(Property.Custom("id", DataType.String), "C032"))
     .ResultsToAggregateQueryResultAsync();
+```
