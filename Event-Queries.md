@@ -27,3 +27,17 @@ var myEvents = await environment.EventQuery("Test")
     .Where(Filter.Equal(Property.Custom("id", DataType.String), "C032"))
     .ResultsToTypeAsync<MyEvent>();
 ```
+
+In this instance the type MyEvent looks like:
+
+```cs
+    public class MyEvent
+    {
+        [ChronologicalEventField("data.value")]
+        public double Value { get; set; }
+
+        public string id { get; set; }
+    }
+```
+
+Note: at present matching the property names to the resulting Json is case sensitive, if MyEvent.id was MyEvent.Id it would not automatically match and would need a ChronologicalEventField
