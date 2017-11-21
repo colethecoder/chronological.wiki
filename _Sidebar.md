@@ -7,6 +7,6 @@ Getting Started
 
 Queries
 * [Events](Event-Queries)
-* Aggregates
+* [Aggregates](Aggregate-Queries)
 * [Where Clauses](Where-Clauses)
 
